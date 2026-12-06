@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغت‌نامه دری از صنف 7 الی 12 - مکاتب معارف افغان ترک لیسه پسرانه شبرغان</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&family=Noto+Nastaliq+Urdu:wght@400..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="logo.png">
+</head>
+
+<body class="dark-mode font-vazir">
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-top-right"></div>
+    <div class="ambient-glow glow-bottom-left"></div>
+
+    <!-- Fixed Glass Top Navbar (Never disappears when scrolling) -->
+    <header class="top-navbar" id="topNavbar">
+        <div class="navbar-inner">
+            <!-- Brand & Logos -->
+            <div class="brand-group" onclick="returnToMainWeb()" style="cursor: pointer;">
+                <img src="logo.png" alt="لوگوی مکتب" class="nav-logo" onerror="this.style.display='none'">
+                <img src="logo 1.png" alt="لوگوی دوم" class="nav-logo secondary-logo" onerror="this.style.display='none'">
+                <div class="brand-text">
+                    <span class="brand-title">لغت‌نامه <span class="text-cyan">دری</span></span>
+                    <span class="brand-sub">افغان ترک شبرغان</span>
+                </div>
+            </div>
+
+            <!-- Customizer Controls -->
+            <div class="header-controls">
+                <select id="fontSwitcherSelect" class="control-pill" title="انتخاب فونت">
+                    <option value="font-vazir">🔤 وزیر</option>
+                    <option value="font-shabnam">شبنم</option>
+                    <option value="font-sahel">ساحل</option>
+                    <option value="font-bzar">B Zar</option>
+                    <option value="font-mitra">B Mitra</option>
+                    <option value="font-nastaliq">نستعلیق</option>
+                </select>
+                <select id="fontSizeSelect" class="control-pill" title="اندازه فونت">
+                    <option value="14">۱۴ px</option>
+                    <option value="16" selected>۱۶ px</option>
+                    <option value="18">۱۸ px</option>
+                    <option value="20">۲۰ px</option>
+                    <option value="22">۲۲ px</option>
+                </select>
+                <button id="darkModeToggle" class="control-pill icon-only" title="تغییر تم شب/روز">☀️</button>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs Bar with Complete Icon Integration -->
+        <nav class="nav-tabs" id="mainNavTabs">
+            <button class="tab-btn active" data-tab="dictionary">
+                <img src="Book.png" alt="" class="tab-icon"> فرهنگ لغت
+            </button>
+            <button class="tab-btn" data-tab="bookmarks">
+                <img src="Heart.png" alt="" class="tab-icon"> لغات دلخواه <span id="bookmarkBadge" class="nav-badge">0</span>
+            </button>
+            <button class="tab-btn" data-tab="quiz">
+                <img src="Exam.png" alt="" class="tab-icon"> چهار جوابه
+            </button>
+            <button class="tab-btn" data-tab="writeExam">
+                <img src="Writing Exam.png" alt="" class="tab-icon"> امتحان نوشتاری
+            </button>
+            <button class="tab-btn" data-tab="flashcards">
+                <img src="FlashCard.png" alt="" class="tab-icon"> فلش کارت
+            </button>
+            <button class="tab-btn" data-tab="match">
+                <img src="Game.png" alt="" class="tab-icon"> بازی مقایسوی
+            </button>
+            <button class="tab-btn" data-tab="speedgame">
+                <img src="Speed.png" alt="" class="tab-icon"> مسابقه سرعت
+            </button>
+            <button class="tab-btn" data-tab="ai">
+                <img src="AI.png" alt="" class="tab-icon"> هوش مصنوعی
+            </button>
+            <button class="tab-btn" data-tab="custom">
+                <img src="Add.png" alt="" class="tab-icon"> افزودن واژه
+            </button>
+            <button class="tab-btn" data-tab="progress">
+                <img src="Progress.png" alt="" class="tab-icon"> پیشرفت
+            </button>
+            <button class="tab-btn" data-tab="random">
+                <img src="Random.png" alt="" class="tab-icon"> تصادفی
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Page Container (Landscape Full-Width) -->
+    <main class="main-wrapper">
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="mainHeaderBanner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    دیپارتمنت زبان و ادبیات دری • لیسه پسرانه شبرغان
+                </div>
+                <h1 class="hero-title">
+                    آموزش هوشمند و جامع <br>
+                    <span class="gradient-text">لغت‌نامه دری صنوف ۷ الی ۱۲</span>
+                </h1>
+                <p class="hero-desc">
+                    مجموعه کامل لغات درسی مکاتب معارف افغان ترک همراه با فلش‌کارت‌های تعاملی، آزمون‌های هوشمند، بازی‌های آموزشی و مشاور ادبی هوش مصنوعی.
+                </p>
+
+                <!-- Quick Hero Action Buttons -->
+                <div class="hero-actions">
+                    <button class="btn-primary-glow" onclick="focusSearch()">
+                        جستجو در واژکان ←
+                    </button>
+                    <button class="btn-secondary-glass" onclick="document.querySelector('[data-tab=\'flashcards\']').click()">
+                        شروع فلش‌کارت 🃏
+                    </button>
+                </div>
+
+                <!-- Hero Metrics Bar -->
+                <div class="hero-metrics">
+                    <div class="metric-item">
+                        <span class="metric-num" id="heroTotalWords">+۱۹۰۰</span>
+                        <span class="metric-label">واژه درسی</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-num">۶ صنف</span>
+                        <span class="metric-label">۷ الی ۱۲</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-num">AI</span>
+                        <span class="metric-label">مشاور ادبی</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Visual Card -->
+            <div class="hero-visual">
+                <div class="code-window-card">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-filename">dari-dictionary.app</span>
+                    </div>
+                    <div class="window-body">
+                        <div id="wordOfTheDay" class="wotd-card"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search & Filter Control Panel -->
+        <section class="controls-panel" id="controlsPanel">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input id="searchInput" class="search-box" type="text" placeholder="جستجوی واژه، معنی یا مفهوم در میان هزاران لغت...">
+                <button id="clearSearchBtn" class="clear-search-btn" title="پاک کردن جستجو" style="display: none;">✕</button>
+            </div>
+
+            <!-- Grade Filter Pills -->
+            <div id="filterContainer" class="filter-container">
+                <button class="filter-btn active" data-grade="all">همه صنوف</button>
+                <button class="filter-btn" data-grade="7">صنف ۷</button>
+                <button class="filter-btn" data-grade="8">صنف ۸</button>
+                <button class="filter-btn" data-grade="9">صنف ۹</button>
+                <button class="filter-btn" data-grade="10">صنف ۱۰</button>
+                <button class="filter-btn" data-grade="11">صنف ۱۱</button>
+                <button class="filter-btn" data-grade="12">صنف ۱۲</button>
+            </div>
+
+            <!-- Alphabet Filter Bar -->
+            <div id="alphabetBar" class="alphabet-bar">
+                <button class="alpha-btn active" data-letter="all">همه</button>
+                <button class="alpha-btn" data-letter="آ">آ</button>
+                <button class="alpha-btn" data-letter="ا">ا</button>
+                <button class="alpha-btn" data-letter="ب">ب</button>
+                <button class="alpha-btn" data-letter="پ">پ</button>
+                <button class="alpha-btn" data-letter="ت">ت</button>
+                <button class="alpha-btn" data-letter="ث">ث</button>
+                <button class="alpha-btn" data-letter="ج">ج</button>
+                <button class="alpha-btn" data-letter="چ">چ</button>
+                <button class="alpha-btn" data-letter="ح">ح</button>
+                <button class="alpha-btn" data-letter="خ">خ</button>
+                <button class="alpha-btn" data-letter="د">د</button>
+                <button class="alpha-btn" data-letter="ذ">ذ</button>
+                <button class="alpha-btn" data-letter="ر">ر</button>
+                <button class="alpha-btn" data-letter="ز">ز</button>
+                <button class="alpha-btn" data-letter="ژ">ژ</button>
+                <button class="alpha-btn" data-letter="س">س</button>
+                <button class="alpha-btn" data-letter="ش">ش</button>
+                <button class="alpha-btn" data-letter="ص">ص</button>
+                <button class="alpha-btn" data-letter="ض">ض</button>
+                <button class="alpha-btn" data-letter="ط">ط</button>
+                <button class="alpha-btn" data-letter="ظ">ظ</button>
+                <button class="alpha-btn" data-letter="ع">ع</button>
+                <button class="alpha-btn" data-letter="غ">غ</button>
+                <button class="alpha-btn" data-letter="ف">ف</button>
+                <button class="alpha-btn" data-letter="ق">ق</button>
+                <button class="alpha-btn" data-letter="ک">ک</button>
+                <button class="alpha-btn" data-letter="گ">گ</button>
+                <button class="alpha-btn" data-letter="ل">ل</button>
+                <button class="alpha-btn" data-letter="م">م</button>
+                <button class="alpha-btn" data-letter="ن">ن</button>
+                <button class="alpha-btn" data-letter="و">و</button>
+                <button class="alpha-btn" data-letter="ه">ه</button>
+                <button class="alpha-btn" data-letter="ی">ی</button>
+            </div>
+        </section>
+
+        <!-- Statistics Bar -->
+        <div id="stats" class="stats"></div>
+
+        <!-- Main Dynamic Content / Word Grid -->
+        <div id="wordList" class="word-list"></div>
+
+        <!-- Pagination / Load More Container -->
+        <div id="loadMoreContainer" style="text-align: center; margin-top: 24px; display: none;">
+            <button id="loadMoreBtn" class="btn-secondary-glass" onclick="loadMoreWords()">
+                نمایش واژه‌های بیشتر ⬇️
+            </button>
+        </div>
+
+    </main>
+
+    <!-- DRAGGABLE DARI MASCOT WIDGET ("DARYAR") WITH MINI-AI & SHAPE-MORPHING -->
+    <div id="mascotContainer" class="mascot-container">
+        <!-- Mini-AI Help Modal Popup -->
+        <div id="mascotChatModal" class="mascot-chat-modal" style="display: none;">
+            <div class="mascot-chat-header">
+                <span>🤖 راهنمای هوشمند دریار</span>
+                <button onclick="toggleMascotChat(event)" style="background:none; border:none; color:#fff; cursor:pointer; font-weight:bold;">✕</button>
+            </div>
+            <div id="mascotChatBody" class="mascot-chat-body">
+                <div class="mascot-msg bot">سلام! من راهنمای شما هستم. هر سوالی درباره این وب‌سایت، فلش‌کارت‌ها یا آزمون‌ها دارید بپرسید!</div>
+            </div>
+            <div class="mascot-chat-input-area">
+                <input type="text" id="mascotInputQuery" placeholder="سوال خود را بپرسید..." onkeypress="handleMascotQueryKey(event)">
+                <button onclick="sendMascotQuery()">ارسال</button>
+            </div>
+        </div>
+
+        <div id="mascotSpeech" class="mascot-speech-bubble" onclick="toggleMascotChat(event)">سلام! برای راهنمایی سایت یا تغییر شکل من، روی من کلیک کن! <img src="Star.png" alt="" style="width:16px; vertical-align:middle;">✨</div>
+        <div id="mascotAvatar" class="mascot-avatar" title="برای تغییر شکل کلیک کنید یا مرا بکشید (Drag)" onclick="morphMascotShape()">
+            <div id="mascotEmoji" class="mascot-owl-face">🦉</div>
+            <div class="mascot-status-dot"></div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" title="بازگشت به بالا" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" class="toast-notification"></div>
+
+    <script src="vocabulary.js"></script>
+    <script src="features.js"></script>
+
+    <!-- Service Worker Registration for Offline Capability -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js')
+            .then((reg) => console.log('Service Worker registered successfully:', reg.scope))
+            .catch((err) => console.log('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+
+</body>
+</html>
